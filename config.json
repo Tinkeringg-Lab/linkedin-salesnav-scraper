@@ -1,0 +1,8 @@
+{
+    "email": "your-linkedin-email@example.com",
+    "password": "your-linkedin-password",
+    "start_url": "https://www.linkedin.com/sales/search/people?query=YOUR_SALES_NAV_SEARCH_URL",
+    "profile_extract_delay_seconds": 2,
+    "rate_limit_wait_seconds": 60,
+    "max_rate_limit_retries": 5
+}
